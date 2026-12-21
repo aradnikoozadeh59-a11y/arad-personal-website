@@ -1,0 +1,266 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>اراد نیکوزاده | سایت شخصی</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700;800&display=swap');
+
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{
+ margin:0;background:#070b18;color:#fff;
+ font-family:Vazirmatn,Tahoma,sans-serif;line-height:1.9
+}
+header{
+ position:sticky;top:0;z-index:5;background:#080e20ee;
+ padding:15px 6%;display:flex;justify-content:space-between;
+ align-items:center;border-bottom:1px solid #168dff55;
+ backdrop-filter:blur(12px)
+}
+.logo{font-size:23px;font-weight:800;color:#54d9ff}
+nav{display:flex;gap:18px}
+nav a{color:#d9eaff;text-decoration:none}
+nav a:hover{color:#55dfff}
+.hero{
+ min-height:570px;padding:70px 8%;display:flex;
+ align-items:center;justify-content:space-between;gap:30px;
+ background:radial-gradient(circle at 75% 40%,#12356b,transparent 45%)
+}
+.hero-content{max-width:580px}
+h1{font-size:clamp(30px,5vw,50px)}
+h1 span{color:#42caff;text-shadow:0 0 20px #159eff}
+p{color:#c1cee2}
+.btn{
+ display:inline-block;padding:11px 24px;border:0;border-radius:12px;
+ background:linear-gradient(90deg,#168dff,#4ce1ff);
+ color:#06101e;font:inherit;font-weight:800;text-decoration:none;
+ cursor:pointer
+}
+section:not(.hero){padding:65px 8%;scroll-margin-top:70px}
+h2{text-align:center;color:#61d8ff;font-size:30px;margin-bottom:28px}
+.card{
+ max-width:850px;margin:15px auto;padding:27px;
+ background:linear-gradient(145deg,#14284a,#0a1429);
+ border:1px solid #238dff66;border-radius:20px;
+ box-shadow:0 0 25px #168dff18
+}
+.robots{display:flex;align-items:center;gap:25px}
+.robot{
+ width:115px;text-align:center;animation:float 3s ease-in-out infinite
+}
+.robot.silver{margin-top:75px;animation-delay:1s}
+.antenna{height:24px;width:4px;background:#60eaff;margin:auto;position:relative}
+.antenna:before{
+ content:"";position:absolute;top:-7px;left:-4px;
+ width:12px;height:12px;border-radius:50%;background:#60eaff;
+ box-shadow:0 0 15px #60eaff
+}
+.head{
+ width:100px;height:80px;margin:auto;border-radius:28px;
+ background:linear-gradient(145deg,#174a7a,#09182e);
+ border:3px solid #52d9ff;display:flex;justify-content:center;
+ align-items:center;gap:18px;position:relative;
+ box-shadow:0 0 25px #168dff66
+}
+.silver .head{
+ background:linear-gradient(145deg,#77758e,#262b43);
+ border-color:#b8a2ff
+}
+.eye{
+ width:13px;height:19px;border-radius:50%;
+ background:#72edff;box-shadow:0 0 12px #72edff;
+ animation:blink 4s infinite
+}
+.silver .eye{background:#c2aaff;box-shadow:0 0 12px #a88bff}
+.mouth{
+ position:absolute;bottom:12px;width:22px;height:8px;
+ border-bottom:2px solid #80eaff;border-radius:50%
+}
+.body{
+ width:83px;height:80px;margin:8px auto;
+ border:3px solid #48caff;border-radius:20px;
+ background:#102a4b;color:#69eaff;
+ display:grid;place-items:center;font-weight:800
+}
+.silver .body{border-color:#b9a2ff;background:#33344e;color:#d0baff}
+.lesson-grid{
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+ gap:14px
+}
+.lesson{
+ padding:17px;border-radius:14px;background:#10203c;
+ border:1px solid #287dca66;cursor:pointer;transition:.25s;
+ text-align:right;color:white;font:inherit;width:100%
+}
+.lesson:hover{transform:translateY(-4px);border-color:#4cdfff}
+.lesson strong{color:#65dfff;display:block}
+.lesson small{color:#b5c5df}
+.detail{
+ display:none;padding:14px;background:#09172e;
+ border:1px solid #40bfff;border-radius:12px;margin-top:8px;
+ color:#d5e8ff;font-size:14px
+}
+.grade{font-size:45px;color:#52dcff;font-weight:800}
+.progress{height:13px;background:#26344f;border-radius:20px;overflow:hidden}
+.progress div{
+ width:95.85%;height:100%;
+ background:linear-gradient(90deg,#168dff,#72eaff)
+}
+.goal{text-align:center}
+.survey label{display:block;margin:10px 0;cursor:pointer}
+textarea{
+ width:100%;margin:15px 0;padding:13px;border-radius:12px;
+ background:#08152b;border:1px solid #328bd0;color:white;
+ font:inherit
+}
+.robot-message{
+ color:#6fe5ff;text-align:center;font-weight:800;
+ font-size:18px;margin-bottom:20px
+}
+#result{color:#70edb6;font-weight:700;margin-top:15px}
+footer{
+ text-align:center;padding:25px;border-top:1px solid #238dff44;
+ color:#aabbd4
+}
+@keyframes float{50%{transform:translateY(-15px)}}
+@keyframes blink{48%{transform:scaleY(.1)}}
+@media(max-width:700px){
+ header{flex-direction:column;gap:10px}
+ nav{flex-wrap:wrap;justify-content:center;gap:12px}
+ .hero{flex-direction:column;text-align:center}
+ .robots{margin:20px auto}
+ section:not(.hero){padding:45px 5%}
+}
+</style>
+</head>
+
+<body>
+<header>
+ <div class="logo">ARAD ✦</div>
+ <nav>
+  <a href="#home">خانه</a>
+  <a href="#about">معرفی</a>
+  <a href="#lessons">درس‌ها</a>
+  <a href="#goals">اهداف</a>
+  <a href="#survey">نظرسنجی</a>
+ </nav>
+</header>
+
+<section class="hero" id="home">
+ <div class="hero-content">
+  <p>✦ به دنیای شخصی من خوش آمدید</p>
+  <h1>سلام، من <span>اراد نیکوزاده</span> هستم!</h1>
+  <p>دانش‌آموز پایه هفتم، علاقه‌مند به فناوری، یادگیری و هوش مصنوعی.</p>
+  <a class="btn" href="#about">بیشتر درباره من</a>
+ </div>
+ <div class="robots">
+  <div class="robot">
+   <div class="antenna"></div>
+   <div class="head"><i class="eye"></i><i class="eye"></i><b class="mouth"></b></div>
+   <div class="body">AI</div>
+  </div>
+  <div class="robot silver">
+   <div class="antenna"></div>
+   <div class="head"><i class="eye"></i><i class="eye"></i><b class="mouth"></b></div>
+   <div class="body">BOT</div>
+  </div>
+ </div>
+</section>
+
+<section id="about">
+ <h2>درباره من</h2>
+ <div class="card">
+  <p>من اراد نیکوزاده هستم و در پایه هفتم تحصیل می‌کنم.
+  به علوم، ریاضی، فناوری، خلاقیت و هوش مصنوعی علاقه دارم.
+  هدفم یادگیری بیشتر و پیشرفت در زندگی تحصیلی است.</p>
+ </div>
+</section>
+
+<section id="lessons">
+ <h2>۱۶ درس و دبیران من</h2>
+ <p style="text-align:center">برای دیدن توضیحات هر درس روی کارت آن کلیک کن.</p>
+ <div class="lesson-grid" id="lessonGrid"></div>
+</section>
+
+<section id="goals">
+ <h2>هدف من: معدل ۲۰</h2>
+ <div class="card goal">
+  <p>معدل فعلی من</p>
+  <div class="grade">۱۹٫۱۷</div>
+  <p>هدف من رساندن معدل به ۲۰ است.</p>
+  <div class="progress"><div></div></div>
+  <h3>با تلاش و پشتکار به هدفم می‌رسم! ⭐</h3>
+ </div>
+</section>
+
+<section id="survey">
+ <h2>نظرسنجی</h2>
+ <div class="card survey">
+  <div class="robot-message">
+   راضی بودید استاد؟ نظرتون رو برام ثبت کنید!
+  </div>
+  <form id="surveyForm">
+   <p>از سایت من راضی بودی؟</p>
+   <label><input type="radio" name="rating" value="عالی بود" required> عالی بود</label>
+   <label><input type="radio" name="rating" value="خوب بود"> خوب بود</label>
+   <label><input type="radio" name="rating" value="متوسط بود"> متوسط بود</label>
+   <label><input type="radio" name="rating" value="نیاز به بهتر شدن دارد"> نیاز به بهتر شدن دارد</label>
+   <textarea id="suggestion" rows="4" placeholder="پیشنهادت رو بنویس..."></textarea>
+   <button class="btn" type="submit">ثبت نظر</button>
+  </form>
+  <div id="result"></div>
+  <small>این نظرسنجی فقط در همین صفحه پیام تأیید نشان می‌دهد و اطلاعات آنلاین ارسال نمی‌کند.</small>
+ </div>
+</section>
+
+<footer>ساخته‌شده با علاقه توسط اراد نیکوزاده 💙</footer>
+
+<script>
+const lessons = [
+["قرآن","استاد محمد رجبی","در این درس با خواندن صحیح آیات قرآن، معنی واژه‌ها و پیام‌های اخلاقی و دینی آشنا می‌شویم. تمرین روخوانی و توجه به مفهوم آیات به یادگیری بهتر کمک می‌کند."],
+["معارف اسلامی","استاد محمد خوشدل","این درس درباره باورهای دینی، اخلاق، مسئولیت‌پذیری و انتخاب رفتار درست است. با بررسی موضوع‌های روزمره، مفاهیم دینی و اخلاقی را بهتر درک می‌کنیم."],
+["املاء فارسی","استاد علیرضا معصومی","در املاء یاد می‌گیریم کلمه‌ها را درست بشنویم و بنویسیم. دقت به شکل حروف، واژه‌های دشوار و نشانه‌های نگارشی باعث بهتر شدن نوشتار می‌شود."],
+["زبان عربی","استاد داود درویش نیا باسفری","در زبان عربی واژه‌ها، ضمیرها، فعل‌ها و جمله‌سازی را می‌آموزیم. تمرین ترجمه جمله‌های ساده و شناخت قواعد پایه به فهم متن کمک می‌کند."],
+["زبان خارجی","استاد علی رسولی","در این درس مهارت‌های شنیدن، صحبت کردن، خواندن و نوشتن انگلیسی را تمرین می‌کنیم. یادگیری واژه‌های جدید و ساخت جمله‌های ساده بسیار مهم است."],
+["علوم تجربی","استاد رضا ناصری","علوم تجربی به ما کمک می‌کند جهان را با مشاهده، پرسش و آزمایش بشناسیم. موضوع‌هایی مانند بدن انسان، مواد، انرژی، زمین و موجودات زنده را بررسی می‌کنیم."],
+["ریاضیات","استاد ایمان نام‌آور","ریاضی درباره عددها، الگوها، کسرها، نسبت، هندسه و حل مسئله است. برای یادگیری بهتر باید مفهوم روش‌ها را بفهمیم و تمرین‌های گوناگون حل کنیم."],
+["تربیت بدنی و سلامت","استاد محمد حیدری","در این درس درباره فعالیت بدنی، آمادگی جسمانی، همکاری گروهی و مراقبت از سلامت می‌آموزیم. گرم کردن و رعایت ایمنی نیز اهمیت زیادی دارد."],
+["مطالعات اجتماعی","استاد رضا کمالیان","این درس درباره تاریخ، جغرافیا، جامعه و زندگی مردم است. با شناخت گذشته و محیط اطراف، جامعه و مسئولیت‌های شهروندی را بهتر می‌فهمیم."],
+["فرهنگ و هنر","استاد مهدی قلیچی زاوه","در این درس با طراحی، رنگ، هنرهای دستی، خلاقیت و میراث فرهنگی آشنا می‌شویم. هنر راهی برای بیان فکرها و احساسات است."],
+["کار و فناوری","استاد آرش نام‌آور","در کار و فناوری مهارت‌های عملی، طراحی، ساخت و استفاده درست از فناوری را یاد می‌گیریم. رعایت ایمنی و تبدیل ایده به راه‌حل کاربردی مهم است."],
+["تفکر و سبک زندگی","استاد مصطفی فدایی","این درس مهارت تصمیم‌گیری، حل مسئله، ارتباط مؤثر و شناخت احساسات را تقویت می‌کند. یاد می‌گیریم انتخاب‌های آگاهانه‌تری داشته باشیم."],
+["فارسی","استاد محمد رمضان‌پور","در فارسی خواندن، درک متن، واژگان، دستور زبان و ادبیات را یاد می‌گیریم. مطالعه شعر و داستان به تقویت زبان و قدرت بیان کمک می‌کند."],
+["نگارش","استاد علیرضا معصومی","در نگارش یاد می‌گیریم فکرهایمان را منظم بنویسیم. انتخاب موضوع، مقدمه، بدنه، نتیجه‌گیری و بازبینی متن از مراحل نوشتن هستند."],
+["هوش مصنوعی","استاد محمد مهدی محسنی","در این درس با مفهوم هوش مصنوعی و کاربردهای آن آشنا می‌شویم. شناخت داده‌ها، الگوها، بررسی درستی اطلاعات و حفظ حریم خصوصی اهمیت دارد."],
+["انضباط","استاد محمود اسمت‌پناه","انضباط به مسئولیت‌پذیری، احترام به دیگران، رعایت قوانین، وقت‌شناسی و همکاری مربوط است. این رفتارها محیط یادگیری را بهتر می‌کنند."]
+];
+
+const grid=document.getElementById("lessonGrid");
+
+lessons.forEach((lesson,index)=>{
+ const card=document.createElement("button");
+ card.className="lesson";
+ card.type="button";
+ card.innerHTML=`<strong>${index+1}. ${lesson[0]}</strong><small>${lesson[1]}</small><div class="detail"></div>`;
+ card.addEventListener("click",()=>{
+  const detail=card.querySelector(".detail");
+  detail.style.display=detail.style.display==="block"?"none":"block";
+  detail.textContent=lesson[2];
+ });
+ grid.appendChild(card);
+});
+
+document.getElementById("surveyForm").addEventListener("submit",function(e){
+ e.preventDefault();
+ const selected=this.querySelector('input[name="rating"]:checked');
+ if(!selected)return;
+ document.getElementById("result").textContent=
+ "ممنون از ثبت نظرتون! پاسخ شما («"+selected.value+"») دریافت شد. 💙🤖";
+});
+</script>
+
+</body>
+</html>
